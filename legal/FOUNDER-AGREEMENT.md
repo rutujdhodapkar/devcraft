@@ -1,5 +1,5 @@
 # Fennark — DevCraft
-## Sole Founder Agreement and Founder Declaration
+## Founder and Co-Founder Agreement
 
 **Status:** Draft for review and execution  
 **Effective date:** The date signed below  
@@ -14,21 +14,21 @@
 
 ## 1. Parties and capacity
 
-This Sole Founder Agreement and Founder Declaration (the **“Agreement”**) is made by:
+This Founder and Co-Founder Agreement (the **“Agreement”**) is made initially by:
 
 **Rutuj Dhodapkar**, referred to in this Agreement as the **“Founder.”**
 
 The Founder is establishing and leading the venture known as **Fennark**, including the product, platform and related activities conducted under the name **DevCraft** (together, the **“Venture”**).
 
-This is a sole-founder document. It does not name, appoint, or create rights for any co-founder, partner, shareholder, director, employee, contractor, advisor, or other person.
+Rutuj Dhodapkar is acknowledged as the original and sole founder as of the Effective Date. This Agreement also establishes the process by which future co-founders and other contributors may be formally admitted through signed accession documents. No person is admitted automatically.
 
 ## 2. Sole-founder declaration
 
 2.1 The Founder declares that, as of the Effective Date, he is the sole founder of the Venture.
 
-2.2 No other person is represented by this Agreement as a founder or co-founder, and no other person receives founder status, equity, voting rights, management authority, or ownership merely by contributing ideas, feedback, services, code, funds, introductions, or other assistance.
+2.2 No other person is a co-founder on the Effective Date unless named in a completed and signed Co-Founder Accession Schedule under Section 14. No person receives founder status, equity, voting rights, management authority, or ownership merely by contributing ideas, feedback, services, code, funds, introductions, or other assistance.
 
-2.3 Any future grant of equity, shares, options, partnership rights, or founder status must be documented separately in a written instrument, approved and signed by the Founder and any legally required parties, and completed in accordance with applicable law.
+2.3 Any future admission of a co-founder, or grant of equity, shares, options, partnership rights, or founder status, must be documented in a written Co-Founder Accession Schedule or other definitive instrument, signed by the Founder, the incoming person, and any legally required parties, and completed in accordance with applicable law.
 
 2.4 This declaration does not override any valid pre-existing written contract, statutory right, third-party ownership, or obligation that binds the Founder or the Venture.
 
@@ -132,6 +132,114 @@ This Agreement does not appoint an executor, nominee, director, trustee, or succ
 ---
 
 ## 13. Founder declaration and signature
+
+I, **Rutuj Dhodapkar**, declare that I am the original and sole founder of Fennark / DevCraft as of the Effective Date. Future co-founders may be admitted only under Section 14 and do not retrospectively change this founding history.
+
+**Founder:** Rutuj Dhodapkar
+
+**Signature:** ____________________________________
+
+**Date:** _________________________________________
+
+**Place:** Pune, Maharashtra, India
+
+---
+
+## 14. Admission of future co-founders and contributors
+
+14.1 **Written admission only.** A person becomes a co-founder only when the Founder and that person sign a Co-Founder Accession Schedule identifying the person, effective date, role, responsibilities, decision rights, equity or compensation (if any), vesting terms (if any), and any agreed restrictions.
+
+14.2 **No implied equity.** Unless the signed Accession Schedule expressly grants a specific equity or ownership interest and the necessary corporate or statutory steps are completed, the incoming co-founder receives no shares, options, profit share, partnership interest, or other ownership by implication.
+
+14.3 **No automatic parity or authority.** The title “co-founder” alone does not create equal ownership, equal voting power, director status, bank authority, signing authority, or unilateral control. Those rights must be expressly stated and legally implemented.
+
+14.4 **Role and performance.** Each incoming co-founder’s role, expected time commitment, deliverables, reporting line, decision scope, and review process must be written in the Accession Schedule. Material changes must be recorded in a signed amendment.
+
+14.5 **Vesting and departure.** If equity or options are granted, the Accession Schedule must specify vesting commencement, vesting duration, cliff (if any), treatment of unvested interests on departure, good-leaver and bad-leaver treatment, repurchase or transfer mechanics, and any applicable company approvals. Do not rely on this framework alone to implement a share transfer or buyback.
+
+14.6 **Intellectual property and confidentiality.** Before receiving repository, product, customer, or confidential access, each co-founder or contributor must sign appropriate confidentiality, invention-disclosure, and intellectual-property assignment documents, subject to applicable law and third-party rights.
+
+14.7 **Conflicts and related-party dealings.** Each co-founder must disclose material conflicts of interest and must not use Venture assets, credentials, confidential information, or opportunities for unauthorised personal benefit.
+
+14.8 **Removal and resignation.** The Accession Schedule and any shareholders’ or operating agreement must define resignation, removal for cause, notice, handover, access revocation, return of property, continuing confidentiality, and treatment of vested and unvested interests. No clause here overrides mandatory employment, company, partnership, or other applicable law.
+
+14.9 **Priority of documents.** For an admitted co-founder, the signed Accession Schedule and any later definitive shareholders’ agreement, LLP agreement, employment or services agreement, IP assignment, and constitutional documents govern the specific rights they address. In case of inconsistency, mandatory law and the later, specifically applicable definitive instrument prevail.
+
+## 15. Co-Founder Accession Schedule (complete separately for each incoming co-founder)
+
+This Schedule becomes effective only when fully completed and signed by the Founder and the incoming co-founder.
+
+- **Incoming co-founder full legal name:** [FULL LEGAL NAME]
+- **Email address:** [EMAIL]
+- **Address:** [ADDRESS]
+- **Effective admission date:** [DATE]
+- **Role and title:** [ROLE]
+- **Responsibilities and deliverables:** [DETAILS]
+- **Time commitment:** [HOURS / FULL-TIME / PART-TIME]
+- **Equity / shares / options (if any):** [EXACT PERCENTAGE OR NUMBER; OTHERWISE “NONE”]
+- **Vesting terms (if any):** [SCHEDULE; OTHERWISE “NOT APPLICABLE”]
+- **Voting / reserved matters (if any):** [DETAILS]
+- **Compensation / expense terms:** [DETAILS]
+- **IP assignment and confidentiality document:** [DOCUMENT NAME / DATE]
+- **Other agreed conditions:** [DETAILS]
+
+**Founder acceptance — Rutuj Dhodapkar**
+
+Electronic signature: [SIGN USING THE SELECTED E-SIGN PROVIDER]
+
+Date and time: [PROVIDER-GENERATED TIMESTAMP]
+
+**Incoming co-founder**
+
+Full legal name: [FULL LEGAL NAME]
+
+Electronic signature: [SIGN USING THE SELECTED E-SIGN PROVIDER]
+
+Date and time: [PROVIDER-GENERATED TIMESTAMP]
+
+Each incoming co-founder must sign a separate completed schedule. A blank or unsigned schedule does not admit anyone or grant any rights.
+
+## 16. Electronic signing and evidence
+
+16.1 **Permitted execution.** The parties may execute this Agreement and each Accession Schedule electronically to the extent permitted by applicable Indian law. Sections 5 and 10A of the Information Technology Act, 2000 recognise electronic signatures in the circumstances specified by that Act and the validity of contracts formed electronically.
+
+16.2 **Preferred signing method.** For stronger identity verification and evidence, use a verifiable electronic-signature workflow from a provider using an electronic signature or Digital Signature Certificate mechanism recognised under the Information Technology Act, 2000 and applicable rules. The Controller of Certifying Authorities describes the Government of India eSign framework and its audit-trail features. A pasted image of a handwritten signature or a typed name is not equivalent in evidentiary strength to a verified digital signature.
+
+16.3 **Signer consent and audit trail.** Each signer must personally review the final, unaltered PDF, affirmatively consent to sign, complete the provider’s authentication process, and retain the signed PDF, completion certificate, timestamps, signer identity evidence, document hash, and audit trail.
+
+16.4 **Document integrity.** The final signed version must be locked against alteration. Any material amendment must be circulated as a new version and signed again by every party whose rights or obligations are affected.
+
+16.5 **Stamp duty and excluded formalities.** Electronic execution does not automatically satisfy applicable stamp duty, notarisation, witnessing, registration, company-law, or other formalities. Obtain advice on Maharashtra stamp duty and the correct execution method before relying on this Agreement.
+
+16.6 **Counterparts.** To the extent permitted by law, the parties may sign separate counterparts electronically. Together, the counterparts form one instrument.
+
+---
+
+## 17. Co-Founder signature register
+
+| Party | Full legal name | Capacity | Accession schedule date | E-sign provider / method | Signed PDF and audit trail retained |
+|---|---|---|---|---|---|
+| 1 | Rutuj Dhodapkar | Original Founder | [DATE] | [PROVIDER / METHOD] | [YES / NO] |
+| 2 | [FULL LEGAL NAME] | Co-Founder | [DATE] | [PROVIDER / METHOD] | [YES / NO] |
+| 3 | [FULL LEGAL NAME] | Co-Founder | [DATE] | [PROVIDER / METHOD] | [YES / NO] |
+
+Do not enter a person in this register as an admitted co-founder until their completed Accession Schedule has been signed by both that person and the Founder.
+
+---
+
+## Execution checklist
+
+Before relying on this document:
+
+- Confirm whether Fennark is a registered legal entity, a proposed entity, or a brand/trade name.
+- Complete a separate Accession Schedule for each co-founder; do not leave equity, vesting, responsibilities, or decision rights ambiguous.
+- Confirm whether company, LLP, partnership, employment, or contractor documents are also required.
+- Have an Indian lawyer review enforceability, Maharashtra stamp duty, execution formalities, IP ownership, and dispute-resolution wording.
+- Use a verifiable e-sign workflow and preserve the signed PDF and complete audit trail.
+- Keep the executed agreement and schedules with the Venture’s important records.
+
+*This is a legal drafting starting point, not a legal opinion or a guarantee of enforceability.*
+
 
 I, **Rutuj Dhodapkar**, declare that:
 
